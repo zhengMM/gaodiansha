@@ -9,9 +9,10 @@ interface ResultCardProps {
   item: FoodItem | DrinkItem | null;
   isSpinning: boolean;
   spinLabel?: string;
+  invitee?: string | null;
 }
 
-export function ResultCard({ item, isSpinning, spinLabel }: ResultCardProps) {
+export function ResultCard({ item, isSpinning, spinLabel, invitee }: ResultCardProps) {
   return (
     <Card className="relative overflow-hidden border-2 border-neon-cyan/20 bg-card/60 backdrop-blur-xl border-neon">
       <div className="absolute inset-0 bg-gradient-to-br from-neon-pink/5 via-transparent to-neon-cyan/5" />
@@ -74,6 +75,18 @@ export function ResultCard({ item, isSpinning, spinLabel }: ResultCardProps) {
               >
                 {item.name}
               </motion.h2>
+              {invitee && (
+                <motion.p
+                  className="text-base font-bold text-neon-pink sm:text-lg"
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.25 }}
+                >
+                  请{" "}
+                  <span className="text-neon-cyan">{invitee}</span>{" "}
+                  一起吃
+                </motion.p>
+              )}
               <motion.p
                 className="text-sm text-muted-foreground"
                 initial={{ opacity: 0 }}

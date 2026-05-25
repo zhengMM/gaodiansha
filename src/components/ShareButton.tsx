@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Share2, Copy, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
+import { formatInviteeShareLine } from "@/lib/invitee";
 import type { RandomResult } from "@/types";
 
 interface ShareButtonProps {
@@ -24,7 +25,10 @@ export function ShareButton({ result, disabled }: ShareButtonProps) {
     if (!result) return "";
     const type = result.category === "eat" ? "吃" : "喝";
     const item = result.item;
-    return `【今天整点啥】今日${type}啥：${item.emoji} ${item.name}\n\nAI毒舌：${result.roast}\n\n#今天整点啥 #随机决定`;
+    const inviteeLine = result.invitee
+      ? `${formatInviteeShareLine(result.invitee)}\n`
+      : "";
+    return `【今天整点啥】今日${type}啥：${item.emoji} ${item.name}\n${inviteeLine}\nAI毒舌：${result.roast}\n\n#今天整点啥 #随机决定`;
   };
 
   const handleShare = async () => {
