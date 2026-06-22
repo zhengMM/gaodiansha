@@ -1,4 +1,58 @@
-export type CategoryType = "eat" | "drink";
+export type CategoryType = "eat" | "drink" | "horoscope";
+
+export type ZodiacSign =
+  | "aries"
+  | "taurus"
+  | "gemini"
+  | "cancer"
+  | "leo"
+  | "virgo"
+  | "libra"
+  | "scorpio"
+  | "sagittarius"
+  | "capricorn"
+  | "aquarius"
+  | "pisces";
+
+export interface HoroscopeDateInfo {
+  weekday: string;
+  weekdayEn: string;
+  gregorian: string;
+  lunar: string;
+  solarTerm: string;
+  quote: string;
+  quoteEn: string;
+}
+
+export interface HoroscopeRatings {
+  health: number;
+  luck: number;
+  love: number;
+  overall: number;
+}
+
+export interface HoroscopeResult {
+  sign: ZodiacSign;
+  signName: string;
+  signEmoji: string;
+  date: HoroscopeDateInfo;
+  ratings: HoroscopeRatings;
+  lucky: {
+    direction: string;
+    sign: string;
+    number: number;
+    color: string;
+  };
+  fortune: {
+    love: string;
+    wealth: string;
+    career: string;
+    overall: string;
+  };
+  tip: string;
+  chickenSoup: string;
+  timestamp: string;
+}
 
 export interface FoodItem {
   id: string;

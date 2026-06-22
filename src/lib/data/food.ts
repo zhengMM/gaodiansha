@@ -31,4 +31,12 @@ export const FOOD_ITEMS: FoodItem[] = [
   { id: "f28", name: "眼泪拌饭", emoji: "😭", tags: ["emo", "加班"], vibe: "咸度刚好，加班人自带调味" },
   { id: "f29", name: "空气系减脂餐", emoji: "💨", tags: ["减肥", "自欺"], vibe: "吃饱了，吃的全是想象力" },
   { id: "f30", name: "碳水叠碳水套餐", emoji: "🍞", tags: ["快乐", "爆炸"], vibe: "米饭配面条配馒头，血糖：我起飞了" },
+  { id: "f31", name: "日料", emoji: "🍱", tags: ["精致", "治愈"], vibe: "一碗一碟，都是匠心" },
+  { id: "f32", name: "烤乳鸽", emoji: "🐦", tags: ["粤菜", "精致"], vibe: "皮脆肉嫩，汁水在舌尖爆炸" },
+  { id: "f33", name: "鸽钵钵鸡", emoji: "🍢", tags: ["川味", "麻辣"], vibe: "鸽子也没想到自己能涮钵钵鸡" },
+  { id: "f34", name: "生腌蟹", emoji: "🦀", tags: ["生腌", "海鲜"], vibe: "一口封神，一口胆战心惊" },
+  { id: "f35", name: "糟粕醋", emoji: "🍲", tags: ["海南", "酸辣"], vibe: "酸爽开胃，海南人的灵魂汤底" },
+  { id: "f36", name: "海南粉", emoji: "🍜", tags: ["海南", "经典"], vibe: "嗦一口粉，才懂什么叫海口" },
+  { id: "f37", name: "傣味", emoji: "🌶️", tags: ["云南", "酸辣"], vibe: "酸辣撒撇，开启异国胃觉" },
+  { id: "f38", name: "潮汕牛肉火锅", emoji: "🥩", tags: ["鲜切", "社交"], vibe: "三上三下，鲜掉眉毛" },
 ];

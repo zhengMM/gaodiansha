@@ -27,7 +27,7 @@ export function Header() {
       </h1>
 
       <p className="mt-3 text-sm text-muted-foreground sm:text-base">
-        吃什么？喝什么？交给命运，顺便挨顿骂
+        吃什么？喝什么？运势如何？交给命运，顺便挨顿骂
       </p>
     </motion.header>
   );

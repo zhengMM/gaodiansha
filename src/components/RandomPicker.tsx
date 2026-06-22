@@ -2,7 +2,7 @@
 
 import { useState, useCallback } from "react";
 import { motion } from "framer-motion";
-import { Dices, RefreshCw, Utensils, Coffee, UserRound } from "lucide-react";
+import { Dices, RefreshCw, Utensils, Coffee, UserRound, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ResultCard } from "@/components/ResultCard";
@@ -11,6 +11,7 @@ import { ShareButton } from "@/components/ShareButton";
 import { FOOD_ITEMS } from "@/lib/data/food";
 import { DRINK_ITEMS } from "@/lib/data/drinks";
 import { enhanceEatResult } from "@/lib/invitee";
+import { HoroscopePanel } from "@/components/HoroscopePanel";
 import { cn, delay, pickRandom } from "@/lib/utils";
 import type { ApiResponse, CategoryType, FoodItem, DrinkItem, RandomResult } from "@/types";
 
@@ -104,7 +105,7 @@ export function RandomPicker() {
   return (
     <div className="w-full max-w-lg mx-auto">
       <Tabs value={category} onValueChange={handleTabChange} className="w-full">
-        <TabsList className="grid w-full grid-cols-2">
+        <TabsList className="grid w-full grid-cols-3">
           <TabsTrigger value="eat" className="gap-2">
             <Utensils className="h-4 w-4" />
             今天吃啥
@@ -112,6 +113,10 @@ export function RandomPicker() {
           <TabsTrigger value="drink" className="gap-2">
             <Coffee className="h-4 w-4" />
             今天喝啥
+          </TabsTrigger>
+          <TabsTrigger value="horoscope" className="gap-2">
+            <Sparkles className="h-4 w-4" />
+            今日运势
           </TabsTrigger>
         </TabsList>
 
@@ -137,6 +142,10 @@ export function RandomPicker() {
             result={activeResult}
             onRandom={handleRandom}
           />
+        </TabsContent>
+
+        <TabsContent value="horoscope" className="mt-6">
+          <HoroscopePanel />
         </TabsContent>
       </Tabs>
     </div>
